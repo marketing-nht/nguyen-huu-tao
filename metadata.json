@@ -1,0 +1,5 @@
+{
+  "name": "PGL AI Pricing Assistant",
+  "description": "A specialized AI tool for Phúc Gia Laboratory (PGL) to lookup and extract precise service quotes from PDF data for certification and testing services.",
+  "requestFramePermissions": []
+}
